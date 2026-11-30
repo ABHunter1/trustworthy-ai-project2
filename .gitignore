@@ -1,0 +1,4 @@
+data/
+features/
+.ipynb_checkpoints/
+.DS_Store
