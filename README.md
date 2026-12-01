@@ -1,6 +1,9 @@
 # CIFAR-10: can we trust the model's confidence?
 
-<img align="right" src="assets/iai-logo.webp" alt="Institute of Artificial Intelligence logo" width="210">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/iai-logo-dark.svg">
+  <img align="right" src="assets/iai-logo.svg" alt="Institute of Artificial Intelligence logo" width="210">
+</picture>
 
 Project 2 for the Trustworthy AI seminar, winter 2026/27  
 Institute of Artificial Intelligence, TU Braunschweig  
